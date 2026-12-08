@@ -10,6 +10,19 @@ Um conjunto de templates e configurações para planejar, pesquisar, escrever e 
 
 > O pacote não inclui a pasta `.obsidian` do vault original. Isso evita compartilhar abas abertas, aparência, atalhos pessoais e configurações de outros fluxos. Siga `CONFIGURACAO.md` para instalar somente o necessário.
 
+## Demonstração
+
+As notas abaixo mostram como o fluxo organiza um projeto, do planejamento até a versão final do roteiro:
+
+| Nota | O que demonstra |
+| --- | --- |
+| `Project` | Painel do projeto, metadados, andamento e capítulos |
+| `00 - Introdução` | Estrutura de capítulo com informações, pesquisa, texto e transição |
+| `Roteiro Completo` | Consolidação automática dos textos e transições dos capítulos |
+| `Direção Completa` | Visão consolidada das orientações de direção |
+
+Os exemplos visuais correspondem à formatação das notas no Obsidian em modo de leitura. O conteúdo de demonstração é apenas estrutural e pode ser adaptado ao seu próprio projeto.
+
 ## Requisitos
 
 - Obsidian para desktop.
