@@ -1,0 +1,11 @@
+# Configurações locais e estado da interface Obsidian
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
