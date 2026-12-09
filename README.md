@@ -16,9 +16,27 @@ Os guias, licença e capturas ficam separados desse pacote de importação. Depo
 
 ## Demonstração
 
-A pasta [Prints/](Prints/) é reservada às capturas do Obsidian em modo de leitura. Ela fica fora de `Import Files/` e não precisa ser copiada para o vault.
+As capturas foram feitas no Obsidian em modo de leitura e mostram a organização do projeto, os capítulos, o roteiro e a direção audiovisual. Os arquivos originais estão na pasta [`Prints/`](Prints/), separada do pacote de importação.
 
-As imagens demonstrativas ainda não foram incorporadas como arquivos neste repositório. Quando estiverem em `Prints/`, poderão ser exibidas nesta seção.
+### Projeto e estrutura narrativa
+
+![Visão geral do projeto](Prints/print1.png)
+
+![Estrutura e planejamento do projeto](Prints/print2.png)
+
+![Identidade do vídeo e brainstorm](Prints/print3.png)
+
+### Capítulos e direção audiovisual
+
+![Informações e pontos de interesse do capítulo](Prints/print4.png)
+
+![Texto, transição e direção audiovisual](Prints/print5.png)
+
+![Painéis de fontes, checagem e anotações](Prints/print6.png)
+
+![Roteiro e checklist de produção](Prints/print7.png)
+
+![Direção completa do capítulo](Prints/print8.png)
 
 ## Requisitos
 
