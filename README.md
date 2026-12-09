@@ -16,27 +16,27 @@ Os guias, licença e capturas ficam separados desse pacote de importação. Depo
 
 ## Demonstração
 
-As capturas foram feitas no Obsidian em modo de leitura e mostram a organização do projeto, os capítulos, o roteiro e a direção audiovisual. Os arquivos originais estão na pasta [`Prints/`](Prints/), separada do pacote de importação.
+As capturas foram feitas no Obsidian em modo de leitura. Os arquivos ficam na pasta [`Prints/`](Prints/), separada do pacote de importação.
 
-### Projeto e estrutura narrativa
+### Capítulo e direção audiovisual
 
-![Visão geral do projeto](Prints/print1.png)
+![Informações e pontos de interesse do capítulo](Prints/print1.png)
 
-![Estrutura e planejamento do projeto](Prints/print2.png)
+![Texto, transição e painel de direção audiovisual](Prints/print2.png)
 
-![Identidade do vídeo e brainstorm](Prints/print3.png)
+![Painéis de música, fontes, checagem e anotações](Prints/print3.png)
 
-### Capítulos e direção audiovisual
+![Visão da direção completa do capítulo](Prints/print4.png)
 
-![Informações e pontos de interesse do capítulo](Prints/print4.png)
+### Projeto e planejamento
 
-![Texto, transição e direção audiovisual](Prints/print5.png)
+![Informações do projeto e progresso dos capítulos](Prints/print5.png)
 
-![Painéis de fontes, checagem e anotações](Prints/print6.png)
+![Identidade do vídeo e brainstorm](Prints/print6.png)
 
-![Roteiro e checklist de produção](Prints/print7.png)
+![Estrutura narrativa, personagens, pesquisa e roteiro](Prints/print7.png)
 
-![Direção completa do capítulo](Prints/print8.png)
+![Checklist de produção](Prints/print8.png)
 
 ## Requisitos
 
