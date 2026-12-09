@@ -10,7 +10,7 @@ actions:
 ```
 
 > [!abstract] Sobre
-> Ambiente de planejamento, pesquisa, escrita, direção e produção de conteúdos audiovisuais. Este README documenta o uso diário. As configurações globais estão em [CONFIGURACAO](../CONFIGURACAO.md).
+> Ambiente de planejamento, pesquisa, escrita, direção e produção de conteúdos audiovisuais. Este README documenta o uso diário. As configurações globais estão em [CONFIGURACAO](https://github.com/PED-LCN/Script-factory/blob/main/CONFIGURACAO.md).
 
 ## 1. Organização do ambiente
 
@@ -52,7 +52,7 @@ Os templates são globais, não exclusivos de um projeto. Cada capítulo guarda 
 
 ### Configuração essencial
 
-- Templater: `utilitários/templates`, File Regex Templates e Trigger on new file creation habilitado. Ver [guia de configuração](../CONFIGURACAO.md).
+- Templater: `utilitários/templates`, File Regex Templates e Trigger on new file creation habilitado. Ver [guia de configuração](https://github.com/PED-LCN/Script-factory/blob/main/CONFIGURACAO.md).
 - Meta Bind: pasta excluída `utilitários/templates`; data `YYYY-MM-DD`; JavaScript do Meta Bind desativado (não é necessário para este fluxo).
 - Dataview: Enable JavaScript Queries e Inline Dataview habilitados; atualização automática habilitada.
 - Markdown table checkboxes: Convert checkboxes outside tables desativado, para preservar tarefas Markdown.
@@ -128,7 +128,7 @@ O gerador usa os quatro templates de projeto, capítulo (se solicitado), roteiro
 | Ctrl + Alt + C | Converter checkboxes (opcional; configurar manualmente) |
 | Ctrl + Alt + J | Próxima posição do cursor (opcional; configurar manualmente) |
 
-Consulte [CONFIGURACAO.md](../CONFIGURACAO.md) para a instalação e os ajustes do Templater. Os atalhos opcionais não estão configurados no ZIP revisado.
+Consulte [CONFIGURACAO.md](https://github.com/PED-LCN/Script-factory/blob/main/CONFIGURACAO.md) para a instalação e os ajustes do Templater. Os atalhos opcionais não estão configurados no ZIP revisado.
 
 ## 6. Links e referências
 

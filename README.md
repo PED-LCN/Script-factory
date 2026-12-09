@@ -9,7 +9,7 @@ Baixe o repositório como ZIP e copie **somente o conteúdo de `Import Files/`**
 ```text
 Import Files/
 ├── Script Factory/
-└── Utilitários/
+└── utilitários/
 ```
 
 Os guias, licença e capturas ficam separados desse pacote de importação. Depois de copiar as duas pastas, siga [CONFIGURACAO.md](CONFIGURACAO.md) para instalar os plugins e configurar o CSS.
